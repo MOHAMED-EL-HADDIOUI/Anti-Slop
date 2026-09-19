@@ -1,0 +1,66 @@
+[workspace]
+members = [
+  "crates/core",
+  "crates/config",
+  "crates/parser",
+  "crates/crawler",
+  "crates/features",
+  "crates/provenance",
+  "crates/dedup",
+  "crates/ranking",
+  "crates/search",
+  "crates/storage",
+  "crates/api",
+  "crates/telemetry",
+  "crates/cli",
+  "apps/api",
+  "workers/ingestion",
+  "workers/crawling",
+  "workers/feature-extraction",
+  "workers/indexing",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/example/anti-slop"
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+axum = { version = "0.7", features = ["macros"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+sqlx = { version = "0.8", features = ["postgres", "runtime-tokio", "uuid", "chrono", "migrate"] }
+reqwest = { version = "0.12", features = ["json", "rustls-tls"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+anyhow = "1"
+thiserror = "2"
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+tower = "0.4"
+tower-http = { version = "0.5", features = ["cors", "trace", "limit"] }
+clap = { version = "4", features = ["derive"] }
+regex = "1"
+url = "2"
+sha2 = "0.10"
+scraper = "0.20"
+ammonia = "4"
+langdetect = "0.4"
+config = "0.14"
+
+anti-slop-core = { path = "crates/core" }
+anti-slop-config = { path = "crates/config" }
+anti-slop-parser = { path = "crates/parser" }
+anti-slop-crawler = { path = "crates/crawler" }
+anti-slop-features = { path = "crates/features" }
+anti-slop-provenance = { path = "crates/provenance" }
+anti-slop-dedup = { path = "crates/dedup" }
+anti-slop-ranking = { path = "crates/ranking" }
+anti-slop-search = { path = "crates/search" }
+anti-slop-storage = { path = "crates/storage" }
+anti-slop-api = { path = "crates/api" }
+anti-slop-telemetry = { path = "crates/telemetry" }

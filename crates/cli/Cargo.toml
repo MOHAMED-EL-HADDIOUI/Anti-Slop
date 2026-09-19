@@ -1,0 +1,20 @@
+[package]
+name = "anti-slop-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "antisloop"
+path = "src/main.rs"
+
+[dependencies]
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+clap.workspace = true
+anyhow.workspace = true
+anti-slop-core.workspace = true
+anti-slop-config.workspace = true
+anti-slop-parser.workspace = true
+anti-slop-ranking.workspace = true
+anti-slop-search.workspace = true

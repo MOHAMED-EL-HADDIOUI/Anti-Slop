@@ -1,0 +1,9 @@
+[package]
+name = "anti-slop-features"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
+regex.workspace = true
+anti-slop-core.workspace = true

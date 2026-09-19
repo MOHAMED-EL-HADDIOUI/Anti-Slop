@@ -1,0 +1,25 @@
+[package]
+name = "anti-slop-server"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "anti-slop-api"
+path = "src/main.rs"
+
+[dependencies]
+tokio.workspace = true
+axum.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tower-http.workspace = true
+tracing.workspace = true
+anyhow.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+dotenvy = "0.15"
+anti-slop-core.workspace = true
+anti-slop-config.workspace = true
+anti-slop-api.workspace = true
+anti-slop-ranking.workspace = true
+anti-slop-telemetry.workspace = true

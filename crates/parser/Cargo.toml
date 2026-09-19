@@ -1,0 +1,15 @@
+[package]
+name = "anti-slop-parser"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+regex.workspace = true
+url.workspace = true
+scraper.workspace = true
+ammonia.workspace = true
+chrono.workspace = true
+anyhow.workspace = true
+anti-slop-core.workspace = true

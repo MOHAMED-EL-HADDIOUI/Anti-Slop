@@ -1,0 +1,11 @@
+[package]
+name = "anti-slop-search"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
+anyhow.workspace = true
+anti-slop-core.workspace = true
+anti-slop-config.workspace = true
+anti-slop-ranking.workspace = true

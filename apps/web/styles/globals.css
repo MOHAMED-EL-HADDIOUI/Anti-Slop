@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+body { background: #0a0a0b; color: #f4f2ec; }
+.score-bar { transition: width 0.6s ease; }
+@media (prefers-reduced-motion: reduce) {
+  .score-bar { transition: none; }
+}

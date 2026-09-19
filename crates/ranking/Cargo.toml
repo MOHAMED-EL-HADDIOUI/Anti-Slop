@@ -1,0 +1,10 @@
+[package]
+name = "anti-slop-ranking"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
+anti-slop-core.workspace = true
+anti-slop-config.workspace = true
+anti-slop-features.workspace = true

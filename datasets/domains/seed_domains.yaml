@@ -1,0 +1,18 @@
+research:
+- arxiv.org
+- openreview.net
+- proceedings.mlr.press
+engineering:
+- tokio.rs
+- postgresql.org
+- kubernetes.io
+- rust-lang.org
+documentation:
+- docs.rs
+- developer.mozilla.org
+government:
+- nist.gov
+forums:
+- news.ycombinator.com
+code:
+- github.com

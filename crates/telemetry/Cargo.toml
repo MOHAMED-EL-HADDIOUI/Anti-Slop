@@ -1,0 +1,9 @@
+[package]
+name = "anti-slop-telemetry"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+tracing.workspace = true
+tracing-subscriber.workspace = true
+anyhow.workspace = true

@@ -1,0 +1,10 @@
+[package]
+name = "anti-slop-config"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_yaml.workspace = true
+anyhow.workspace = true
+anti-slop-core.workspace = true

@@ -1,0 +1,9 @@
+[package]
+name = "anti-slop-dedup"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
+sha2.workspace = true
+anti-slop-core.workspace = true
